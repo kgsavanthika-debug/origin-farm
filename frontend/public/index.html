@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#2f3e28" />
+        <title>Origin.farm — Where Love Grows | Farm-Fresh Goats, Mutton, Chicken &amp; Eggs</title>
+        <meta
+            name="description"
+            content="Origin.farm is a family-run farm in Tamil Nadu raising live goats, mutton, free-range chicken and pasture-raised eggs with patience and love. Enquire directly on WhatsApp or by phone."
+        />
+        <meta name="robots" content="index, follow" />
+        <link rel="canonical" href="https://origin.farm/" />
+        <link rel="icon" type="image/svg+xml" href="%PUBLIC_URL%/favicon.svg" />
+
+        <!-- Social sharing previews -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Origin.farm" />
+        <meta property="og:title" content="Origin.farm — Where Love Grows" />
+        <meta
+            property="og:description"
+            content="A heritage farm in Tamil Nadu. Live goats, mutton, chicken and farm eggs — raised slowly, enquired directly."
+        />
+        <meta property="og:url" content="https://origin.farm/" />
+        <meta
+            property="og:image"
+            content="https://images.unsplash.com/photo-1767306053549-174e22eceea0?q=85&w=1200&auto=format&fit=crop"
+        />
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <!-- Local business information -->
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Farm",
+                "name": "Origin.farm",
+                "slogan": "Where Love Grows",
+                "url": "https://origin.farm",
+                "telephone": "+917845525500",
+                "founder": { "@type": "Person", "name": "Anandh" },
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressRegion": "Tamil Nadu",
+                    "addressCountry": "IN"
+                },
+                "geo": {
+                    "@type": "GeoCoordinates",
+                    "latitude": 11.1852748,
+                    "longitude": 77.268972
+                },
+                "sameAs": ["https://instagram.com/origin.farm.tv"]
+            }
+        </script>
+
+        <!-- Google Analytics 4 — loads only when a real GA4 measurement id is configured -->
+        <script>
+            (function () {
+                try {
+                    var id = "%REACT_APP_GA_MEASUREMENT_ID%";
+                    if (/^G-[A-Z0-9]+$/.test(id)) {
+                        var s = document.createElement("script");
+                        s.async = true;
+                        s.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
+                        document.head.appendChild(s);
+                        window.dataLayer = window.dataLayer || [];
+                        window.gtag = function () {
+                            window.dataLayer.push(arguments);
+                        };
+                        window.gtag("js", new Date());
+                        window.gtag("config", id);
+                    }
+                } catch (e) {}
+            })();
+        </script>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <noscript>You need to enable JavaScript to run this app.</noscript>
+        <div id="root"></div>
+    </body>
+</html>
