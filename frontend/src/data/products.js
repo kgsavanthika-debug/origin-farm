@@ -19,7 +19,7 @@ export const PRODUCTS = [
             "Healthy, well-cared-for herd, checked daily",
             "Bulk and festival enquiries welcome",
         ],
-        hero: "/images/farm.jpeg",
+        hero: "/images/live-goats.jpeg",
         heroAlt: "Live goats grazing on green pasture at Origin.farm",
         gallery: [
             { src: IMG.goatsIndoor, alt: "Goats in the farm shelter at Origin.farm" },

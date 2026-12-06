@@ -43,7 +43,7 @@ export default function Farm() {
                 eyebrow="Our Farm — Tamil Nadu, India"
                 title={<>The land we love.</>}
                 lead="Origin.farm sits on open green country where pasture, animals and family share the same daily rhythm. This is where everything we offer is raised."
-                image={IMG.farmSunrise}
+                image="/images/farm.jpeg"
                 imageAlt="Sunrise over the grazing land of Origin.farm"
             />
 

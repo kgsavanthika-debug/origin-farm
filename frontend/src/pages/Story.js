@@ -39,7 +39,7 @@ export default function Story() {
                 eyebrow="Our Story"
                 title={<>Where love grows.</>}
                 lead="Origin.farm began with one family and one belief: that food raised with care simply tastes of that care."
-                image={IMG.pastureGate}
+                image="/images/farm.jpeg"
                 imageAlt="Open pasture and gate at Origin.farm"
             />
 
